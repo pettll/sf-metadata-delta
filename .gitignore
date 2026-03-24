@@ -1,0 +1,16 @@
+# Node
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+
+# Claude Code
+.claude/
+CLAUDE.md
